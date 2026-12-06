@@ -1,0 +1,33 @@
+{
+  "name": "photo-metadata-audit",
+  "version": "1.0.0",
+  "description": "List GPS and camera fields stored in JPEG, PNG and WebP photos before you share them. Read only, no dependencies.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "photo-metadata-audit": "bin/photo-metadata-audit.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "exif",
+    "privacy",
+    "photos",
+    "cli",
+    "gps"
+  ],
+  "files": [
+    "src",
+    "bin",
+    "LICENSE",
+    "README.md"
+  ]
+}
